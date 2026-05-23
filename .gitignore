@@ -1,3 +1,9 @@
 Extractify/backend/.env
 /Extractify/backend/__pycache__
 /.ipynb_checkpoints
+Extractify/backend/app/api/__pycache__/routes.cpython-312.pyc
+Extractify/backend/app/__pycache__/__init__.cpython-312.pyc
+Extractify/backend/app/__pycache__/main.cpython-312.pyc
+Extractify/backend/test_api.py
+Extractify/backend/app/models/__pycache__/schemas.cpython-312.pyc
+Extractify/backend/app/services/__pycache__/llm_service.cpython-312.pyc
