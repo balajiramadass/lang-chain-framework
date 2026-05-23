@@ -35,7 +35,9 @@ if st.button("Analyze Feedback"):
                 col2.metric("Urgency Score (1-5)", data.get("urgency_score"))
                 
                 st.subheader("Key Issues Identified:")
-                for issue in data.get("key_issues", []):
+                # Backend may return 'key_issue' or 'key_issues' depending on schema
+                issues = data.get("key_issues") or data.get("key_issue") or []
+                for issue in issues:
                     st.write(f"- {issue}")
                     
             except requests.exceptions.RequestException as e:
